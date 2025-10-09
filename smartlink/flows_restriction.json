@@ -1,0 +1,88 @@
+[
+    {
+        "id": "552cb9906873f777",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": [],
+        "extensionId": "3f242e55-c3f1-450d-81d7-b3800c3206da"
+    },
+    {
+        "id": "e81d9fc834445f7d",
+        "type": "inject",
+        "z": "552cb9906873f777",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 160,
+        "y": 180,
+        "wires": [
+            [
+                "0d4ee2dac44db892"
+            ]
+        ]
+    },
+    {
+        "id": "f7846268d1dd8a48",
+        "type": "tasy data access",
+        "z": "552cb9906873f777",
+        "name": "",
+        "x": 530,
+        "y": 180,
+        "wires": [
+            [
+                "0492cfe81ccb9e69"
+            ]
+        ]
+    },
+    {
+        "id": "0d4ee2dac44db892",
+        "type": "sql builder",
+        "z": "552cb9906873f777",
+        "parameters": [],
+        "name": "",
+        "field": "topic",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "template": "select * from MATERIAL_ESTABELECIMENTO",
+        "output": "str",
+        "x": 330,
+        "y": 180,
+        "wires": [
+            [
+                "f7846268d1dd8a48"
+            ]
+        ]
+    },
+    {
+        "id": "0492cfe81ccb9e69",
+        "type": "debug",
+        "z": "552cb9906873f777",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 740,
+        "y": 180,
+        "wires": []
+    }
+]
