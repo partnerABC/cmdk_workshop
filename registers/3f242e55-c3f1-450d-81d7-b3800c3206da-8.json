@@ -1,0 +1,197 @@
+{
+  "changes" : [ {
+    "event_info" : {
+      "date" : "10/10/2025 12:14:42",
+      "sequence" : 700007,
+      "date_format" : "dd/mm/rrrr hh24:mi:ss",
+      "dml_operation" : "UPDATE",
+      "table_name" : "OBJETO_SISTEMA",
+      "tag_name" : "CMDK",
+      "tasy_user" : "clferreira",
+      "guid" : "a90ebdc6-9c70-4ccd-9668-45b7bafe111d"
+    },
+    "server_info" : {
+      "charset" : "AMERICAN_AMERICA.AL32UTF8",
+      "database_version" : "19.0",
+      "instance_name" : "phcdb4"
+    },
+    "session_info" : {
+      "machine" : "aa2f5c3581dd",
+      "os_user" : "root",
+      "tasy_user" : "clferreira"
+    },
+    "primary_key_values" : [ {
+      "column_name" : "NM_OBJETO",
+      "data_type" : "VARCHAR2",
+      "new_value" : "CMDKLTD_PROCESSA_XML_DEMO2025",
+      "old_value" : "CMDKLTD_PROCESSA_XML_DEMO2025"
+    }, {
+      "column_name" : "IE_BANCO",
+      "data_type" : "VARCHAR2",
+      "new_value" : "Oracle",
+      "old_value" : "Oracle"
+    } ],
+    "column_values" : [ {
+      "column_name" : "NM_OBJETO",
+      "data_type" : "VARCHAR2",
+      "new_value" : "CMDKLTD_PROCESSA_XML_DEMO2025",
+      "old_value" : "CMDKLTD_PROCESSA_XML_DEMO2025"
+    }, {
+      "column_name" : "IE_TIPO_OBJETO",
+      "data_type" : "VARCHAR2",
+      "new_value" : "PROCEDURE",
+      "old_value" : "PROCEDURE"
+    }, {
+      "column_name" : "DS_SCRIPT_CRIACAO",
+      "data_type" : "LONG",
+      "new_value" : "CREATE OR REPLACE PROCEDURE CMDKLTD_PROCESSA_XML_DEMO2025(\n    p_xml IN CLOB\n) AS\nBEGIN\n\n    DBMS_OUTPUT.PUT_LINE('Tamanho do XML: ' || DBMS_LOB.GETLENGTH(p_xml));\n\n    DECLARE\n        v_xml XMLTYPE;\n    BEGIN\n        v_xml := XMLTYPE(p_xml);\n        DBMS_OUTPUT.PUT_LINE('Root element: ' || v_xml.getRootElement());\n    END;\nEND;\n/",
+      "old_value" : "CREATE OR REPLACE PROCEDURE CMDKLTD_PROCESSA_XML_DEMO2025(\n    p_xml IN CLOB\n) AS\nBEGIN\n\n    DBMS_OUTPUT.PUT_LINE('Tamanho do XML: ' || DBMS_LOB.GETLENGTH(p_xml));\n\n    DECLARE\n        v_xml XMLTYPE;\n    BEGIN\n        v_xml := XMLTYPE(p_xml);\n        DBMS_OUTPUT.PUT_LINE('Root element: ' || v_xml.getRootElement());\n    ENDe\nEND;\n/"
+    }, {
+      "column_name" : "NR_SEQUENCIA",
+      "data_type" : "NUMBER",
+      "new_value" : 10157336,
+      "old_value" : 10157336
+    } ]
+  }, {
+    "event_info" : {
+      "date" : "10/10/2025 12:14:42",
+      "sequence" : 400,
+      "date_format" : "dd/mm/rrrr hh24:mi:ss",
+      "dml_operation" : "INSERT",
+      "table_name" : "DIC_EXPRESSAO",
+      "tag_name" : "CMDK",
+      "tasy_user" : "clferreira",
+      "guid" : "6769be8a-a7c7-40ad-a55d-ba659e5bae01"
+    },
+    "server_info" : {
+      "charset" : "AMERICAN_AMERICA.AL32UTF8",
+      "database_version" : "19.0",
+      "instance_name" : "phcdb4"
+    },
+    "session_info" : {
+      "machine" : "aa2f5c3581dd",
+      "os_user" : "root",
+      "tasy_user" : "clferreira"
+    },
+    "primary_key_values" : [ {
+      "column_name" : "CD_EXPRESSAO",
+      "data_type" : "NUMBER",
+      "new_value" : 1141146,
+      "old_value" : null
+    } ],
+    "column_values" : [ {
+      "column_name" : "CD_EXPRESSAO",
+      "data_type" : "NUMBER",
+      "new_value" : 1141146,
+      "old_value" : null
+    }, {
+      "column_name" : "NM_USUARIO",
+      "data_type" : "VARCHAR2",
+      "new_value" : "clferreira",
+      "old_value" : null
+    }, {
+      "column_name" : "DT_ATUALIZACAO",
+      "data_type" : "DATE",
+      "new_value" : "10/10/2025 11:58:11",
+      "old_value" : null
+    }, {
+      "column_name" : "DS_GLOSSARIO",
+      "data_type" : "VARCHAR2",
+      "new_value" : "Teste de libera\u00e7\u00e3o de vers\u00e3o para demo",
+      "old_value" : null
+    }, {
+      "column_name" : "DT_ATUALIZACAO_NREC",
+      "data_type" : "DATE",
+      "new_value" : "10/10/2025 11:58:11",
+      "old_value" : null
+    }, {
+      "column_name" : "NM_USUARIO_NREC",
+      "data_type" : "VARCHAR2",
+      "new_value" : "clferreira",
+      "old_value" : null
+    } ]
+  }, {
+    "event_info" : {
+      "date" : "10/10/2025 12:14:42",
+      "sequence" : 401,
+      "date_format" : "dd/mm/rrrr hh24:mi:ss",
+      "dml_operation" : "INSERT",
+      "table_name" : "DIC_EXPRESSAO_CUSTOM",
+      "tag_name" : "CMDK",
+      "tasy_user" : "clferreira",
+      "guid" : "1380b5ac-e7e5-4d9a-a6b9-b33fd235c3e8"
+    },
+    "server_info" : {
+      "charset" : "AMERICAN_AMERICA.AL32UTF8",
+      "database_version" : "19.0",
+      "instance_name" : "phcdb4"
+    },
+    "session_info" : {
+      "machine" : "aa2f5c3581dd",
+      "os_user" : "root",
+      "tasy_user" : "clferreira"
+    },
+    "primary_key_values" : [ {
+      "column_name" : "NR_SEQUENCIA",
+      "data_type" : "NUMBER",
+      "new_value" : 21430,
+      "old_value" : null
+    } ],
+    "column_values" : [ {
+      "column_name" : "DS_IDIOMA",
+      "data_type" : "VARCHAR2",
+      "new_value" : "en",
+      "old_value" : null
+    }, {
+      "column_name" : "IE_SITUACAO",
+      "data_type" : "VARCHAR2",
+      "new_value" : "A",
+      "old_value" : null
+    }, {
+      "column_name" : "DS_LOCALE",
+      "data_type" : "VARCHAR2",
+      "new_value" : "en_US",
+      "old_value" : null
+    }, {
+      "column_name" : "DS_EXPRESSAO",
+      "data_type" : "VARCHAR2",
+      "new_value" : "Pending records for demo",
+      "old_value" : null
+    }, {
+      "column_name" : "CD_EXPRESSAO",
+      "data_type" : "NUMBER",
+      "new_value" : 1141146,
+      "old_value" : null
+    }, {
+      "column_name" : "DS_LAYER",
+      "data_type" : "VARCHAR2",
+      "new_value" : "CORE.CMDK_LTDA",
+      "old_value" : null
+    }, {
+      "column_name" : "DT_ATUALIZACAO_NREC",
+      "data_type" : "DATE",
+      "new_value" : "10/10/2025 11:58:11",
+      "old_value" : null
+    }, {
+      "column_name" : "NR_SEQUENCIA",
+      "data_type" : "NUMBER",
+      "new_value" : 21430,
+      "old_value" : null
+    }, {
+      "column_name" : "DT_ATUALIZACAO",
+      "data_type" : "DATE",
+      "new_value" : "10/10/2025 11:58:11",
+      "old_value" : null
+    }, {
+      "column_name" : "NM_USUARIO",
+      "data_type" : "VARCHAR2",
+      "new_value" : "clferreira",
+      "old_value" : null
+    }, {
+      "column_name" : "NM_USUARIO_NREC",
+      "data_type" : "VARCHAR2",
+      "new_value" : "clferreira",
+      "old_value" : null
+    } ]
+  } ]
+}
